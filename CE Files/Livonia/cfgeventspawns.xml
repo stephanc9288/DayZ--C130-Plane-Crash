@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<eventposdef>
+
+<!--        These event spawn locations were provided by a member of the DayZ community. I take no responsibility for the spawn locations or their accuracy. 
+            You can edit the x/z coordinates to your liking. 
+            If you want to add new locations. Simply get the coordinates and add the values and locations below. Make sure to choose an area of the map that is free of vegetation and is either mostly level or only has a slight slope.
+-->
+
+
+
+<!--Add this section to the bottom of your cfgeventspawns.xml file before the closing </eventposdef> tag-->
+        <event name="StaticPlaneCrash">
+                <zone smin="1" smax="3" dmin="3" dmax="5" r="45" />
+                <pos x="2248.228516" z="7195.353027" a="0" />			<!-- Toplin -->
+                <pos x="7713.379883" z="6420.419922" a="0" />			<!-- Radunin -->
+                <pos x="6288.295410" z="3219.153564" a="0" />			<!-- Nadbor -->
+                <pos x="1836.593262" z="5400.931152" a="0" />			<!-- Toplin2 -->
+                <pos x="11611.299805" z="4419.810059" a="0" />			<!-- Gieraltow -->
+                <pos x="4870.981934" z="10289.901367" a="0" />			<!-- Gliniska -->
+                <pos x="3813.540039" z="12027.500000" a="0" />			<!-- Lukow -->
+                <pos x="6912.629883" z="11519.500000" a="0" />			<!-- Brena -->
+                <pos x="10033.700195" z="10976.200195" a="0" />			<!-- Tarnow -->
+                <pos x="11063.900391" z="10776.700195" a="0" />			<!-- Grabin -->
+                <pos x="11591.833984" z="9054.726563" a="0" />			<!-- Sitnik -->
+                <pos x="9585.119141" z="8386.539063" a="0" />			<!-- Borek -->
+                <pos x="7678.128906" z="8668.486328" a="0" />			<!-- Zapadilsko -->
+                <pos x="6647.198242" z="9963.123047" a="0" />			<!-- Sobotka -->
+    </event>
+
+
+</eventposdef>

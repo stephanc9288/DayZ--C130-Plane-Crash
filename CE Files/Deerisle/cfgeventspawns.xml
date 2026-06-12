@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<eventposdef>
+
+
+    <!--Add this section to the bottom of your cfgeventspawns.xml file before the closing </eventposdef> tag-->
+	<event name="StaticPlaneCrash">
+		<zone smin="1" smax="3" dmin="3" dmax="5" r="45" />
+		<pos x="5917.60" z="3796.09" a="-108" />			<!-- South Airfield 1 -->
+		<pos x="5679.81" z="3298.38" a="-18.0" />			<!-- South Airfield 2 -->
+		<pos x="5030.90" z="3084.94" a="18.0" />			<!-- South Airfield 3 -->
+		<pos x="2671.50" z="3946.01" a="99.0" />			<!-- Paris Island -->
+		<pos x="3939.48" z="5260.66" a="-81.0" />			<!-- Westbrook -->
+		<pos x="7797.98" z="10693.00" a="-63.0" />			<!-- KMUC -->
+		<pos x="7082.86" z="12569.70" a="72.0" />			<!-- KMUC -->
+		<pos x="6092.21" z="12194.70" a="126.0" />			<!-- KMUC -->
+		<pos x="890.63" z="11344.70" a="135.0" />			<!-- Deepwater -->
+		<pos x="1699.52" z="14913.60" a="-45.0" />			<!-- North Haven -->
+		<pos x="1700.88" z="15727.40" a="-117.0" />			<!-- North Haven -->
+		<pos x="2732.21" z="14720.50" a="144.0" />			<!-- Island East of North Haven -->
+		<pos x="6058.75" z="13444.70" a="126.0" />			<!-- Portland -->
+		<pos x="8029.71" z="13731.20" a="-171.0" />			<!-- Empty Area East of Portland -->
+		<pos x="8906.58" z="15599.80" a="153.0" />			<!-- North Airfield -->
+		<pos x="9160.77" z="15425.60" a="-36.0" />			<!-- North Airfield -->
+		<pos x="9557.91" z="15272.70" a="-99.0" />			<!-- North Airfield -->
+		<pos x="11005.5" z="15100.60" a="-144.0" />			<!-- North Island 1 -->
+		<pos x="11531.80" z="14917.60" a="0.001" />			<!-- North Island 2 -->
+		<pos x="9966.51" z="15838.20" a="117.0" />			<!-- North Island 3 -->
+		<pos x="9890.16" z="12623.50" a="-45.0" />			<!-- Bayville MB -->
+		<pos x="10587.40" z="10533.60" a="45.0" />			<!-- East Harbor Entrance -->
+		<pos x="12914.60" z="9722.78" a="81.0" />			<!-- Area 42 -->
+		<pos x="13542.40" z="9652.64" a="-63.0" />			<!-- Area 42 -->
+		<pos x="12300.50" z="7901.37" a="-72.0" />			<!-- East Military Sandbar -->
+		<pos x="14409.80" z="6787.38" a="-108.0" />			<!-- East Military -->
+		<pos x="13796.90" z="2643.30" a="18.0" />			<!-- Crater -->
+		<pos x="13368.30" z="1061.29" a="81.0" />			<!-- Crater -->
+		<pos x="11119.40" z="2372.87" a="-108.0" />			<!-- Mine -->
+		<pos x="10143.30" z="6427.23" a="-81.0" />			<!-- FairField -->
+	</event>
+
+
+</eventposdef>
